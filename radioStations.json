@@ -21,7 +21,7 @@
     "name": "广东音乐",
     "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/gd993.png",   
     "iurl": "https://satellitepull.cnr.cn/live/wxgdyyzs/playlist.m3u8",   
-    "category": "Music"  
+    "category": "GDHK"  
   },
   {
     "name": "珠江台",
@@ -77,6 +77,12 @@
     "iurl": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLbk8xgD8UcPzDCRi6OmknIZc67Td3x04I",   
     "category": "YTlist"  
   },
+  {
+    "name": "古都电台",
+    "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/logo_01345yu.png",   
+    "iurl": "gudu://live",   
+    "category": "taiwan"  
+  }, 
   {
     "name": "好投资",
     "imageUrl": "https://yt3.googleusercontent.com/rRLGNDCKvo8p4m48BBb3e0W4gyqclu9geaWiCvg2u5Mu2ujgpr-u-k10fqj3esGnqH0nBoQ8=s160-c-k-c0x00ffffff-no-rj",   
