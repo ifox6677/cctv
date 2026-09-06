@@ -4,12 +4,6 @@
     "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/gdxw.png",   
     "iurl": "https://www.gdtv.cn/audioChannelDetail/85",   
     "category": "GDHK"  
-  }, 
-  {
-    "name": "央广（官网）",
-    "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/cnr0000.jpg",  
-    "iurl": "https://www.cnr.cn/gbzb/",
-    "category": "GDHK" 
   },    
   {
     "name": "广东新闻",
@@ -382,7 +376,7 @@
     "name": "大千电台",
     "imageUrl": "https://images.radiosonline.app/508/zCDf6T2tLL.png",  
     "iurl": "http://125.227.87.206:8000/FM99.1?.mp3",
-    "category": "GDHK"  
+    "category": "taiwan2"  
   },   
   {
     "name": "东莞交通",
