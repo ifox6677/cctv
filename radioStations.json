@@ -431,7 +431,13 @@
     "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/rthk-5.jpg",   
     "iurl": "https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/index_64_a.m3u8",   
     "category": "xianggang"  
-  },  
+  }, 
+  {
+    "name": "晚間新聞天地",
+    "imageUrl": "https://webstatic.rthk.hk/oldassets/images/rthk/radio5/eveningnews/programme_photo_l.jpg",   
+    "iurl": "https://apip01.rthk.hk/apps/otg3in1/feeds.php?action=radio_get_episode_list&pid=694&page=0",   
+    "category": "xianggang"  
+  },   
   {
     "name": "深圳飞扬",
     "imageUrl": "https://raw.githubusercontent.com/ifox6677/live/main/radio/%E6%B7%B1%E5%9C%B3%E9%A3%9E%E6%89%AC971.png",   
