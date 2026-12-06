@@ -155,6 +155,48 @@
     "iurl": "http://43.254.16.40:8000/ML.FM91.7?.mp3",
     "category": "taiwan2" 
   },
+  {
+    "name": "越南之声",
+    "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/1691904397-vovworld.png",  
+    "iurl": "https://audio-lss.vov.vn/live/vov5.m3u8",
+    "category": "xmgspace"  
+  },
+  {
+    "name": "朝鲜之声",
+    "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/1759148434-logo_c.png",  
+    "iurl": "https://stream.intchoson.com/vok/index.m3u8",
+    "category": "xmgspace"  
+  },  
+  {
+    "name": "土耳其之声",
+    "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/TRT_TSR_logo.svg",  
+    "iurl": "https://radio-trtvoteast.medya.trt.com.tr/master.m3u8",
+    "category": "xmgspace"  
+  },
+  {
+    "name": "国际广播电台",
+    "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/fly-radio-fm-89-5.jpg",  
+    "iurl": "https://rfienchinois64k.ice.infomaniak.ch/rfienchinois-64.mp3",
+    "category": "xmgspace"  
+  },
+  {
+    "name": "印度尼西亚之声",
+    "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/Indonesia_2023.svg_.png",  
+    "iurl": "https://stream-node0.rri.co.id/streaming/25/9125/voi.mp3",
+    "category": "xmgspace"  
+  },
+  {
+    "name": "FEBC远东广播",
+    "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/1787715455-lyradio_logo.png",  
+    "iurl": "https://c23.radioboss.fm/stream/194",
+    "category": "xmgspace"  
+  },  
+  {
+    "name": "蒙古之声",
+    "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/1684503738-va.jpg",  
+    "iurl": "https://api.xmgspace.me/api/vom-latest/",
+    "category": "xmgspace"  
+  },  
  {
    "name":"HIT FM 宜蘭 FM97.1",
    "imageUrl":"https://raw.githubusercontent.com/ifox6677/cctv/main/png/Hitfm_logo.jpg",
