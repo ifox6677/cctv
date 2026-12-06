@@ -150,6 +150,18 @@
     "category": "taiwan2" 
   },
   {
+    "name": "KBS WORLD",
+    "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/3556930802.gif",  
+    "iurl": "https://api.xmgspace.me/api/kbs-stream/",
+    "category": "xmgspace"  
+  },
+  {
+    "name": " 西班牙广播",
+    "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/1747837658-RNE_Radio_Exterior_de_Espana.png",  
+    "iurl": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_re_main_720.m3u8",
+    "category": "xmgspace"  
+  },  
+  {
     "name": "新客家",
     "imageUrl": "https://raw.githubusercontent.com/ifox6677/cctv/main/png/mlkj.jpg",  
     "iurl": "http://43.254.16.40:8000/ML.FM91.7?.mp3",
